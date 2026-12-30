@@ -79,7 +79,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\package.ps1
 
 ## プライバシーポリシー
 
-https://privacy.love-live.jp/ で公開しています。全拡張機能で共通のポリシーで、このリポジトリとは別の、プライバシーポリシー用のリポジトリで管理しています。
+https://sengamasaya.github.io/Privacy-Policy/ で公開しています。全拡張機能で共通のポリシーで、このリポジトリとは別の、プライバシーポリシー用のリポジトリで管理しています。
 
 ## バージョン
 
